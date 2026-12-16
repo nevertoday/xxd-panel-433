@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 433｜Relief-Line Stamp: keeps the photograph and turns its subject into a geometric emblem in a square stamp on a warm grey-white ground. One colour is cut in bold relief lines and sits on masses stippled in the other, with dry-brush gaps. The hues follow the photo, a complementary pair in a bright mid-high key, nostalgic, bright and dignified. The stamp sits centred and slightly high, with even margins, and image plus lettering roughly matches the empty ground. Arc lettering and the name at the foot share that knife. Below, a short heavy title at the left, a small place at the right, and museum-label lines. The title names an object or place, English only alongside, any language, simplified Chinese when used, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-433 or asks for a relief-line stamp or stippled souvenir emblem from a photo.",
+  "short_description": "线刻方章：把照片主体收成方章里的几何徽记，一色粗线压在另一色点描上",
+  "zh-CN": {
+    "name": "线刻方章",
+    "tagline": "把照片主体收成方章里的几何徽记，一色粗线压在另一色点描上。",
+    "look": "上半留着原照片的真实摄影风貌，主体、大形和现场的光都在，不往照片上加字。下半换成暖浅灰白的底，居中略偏上放方形旅行纪念章，主体和大形收成章面里的几何徽记；阳刻粗线刻出主体，压在另一色点描渐层的大形上，盖出来带着飞白，色相随照片变，只留互补色，对比很强，基调偏亮、鲜亮，看着怀旧、明快、庄重。章面沿中轴摆，四周页边清楚匀齐，图文不碰边，下半里图文和留白大致相当；章内沿弧的小字和章底的名称跟刻图同一把刀，章下说明左对齐压住重心，左边粗短标题，右边小地名，底下附展签注释。标题取照片里的具体物件或地点，不写感悟，文字不限语种，用到中文时用简体，英文只并排作陪衬，排法像克制的瑞士编辑页。",
+    "traits": [
+      "互补色线刻方章",
+      "阳刻粗线压点描大形",
+      "盖章飞白",
+      "暖浅灰白底与匀齐页边",
+      "沿弧小字与章下展签"
+    ],
+    "good": [
+      "轮廓和大形清楚的单个主体：一朵花、一只鹿、一座风车、一台闹钟",
+      "能收成几何徽记的景物：塔和山、白墙小屋、窗里的松、一碗刨冰",
+      "互补色已经分开的明亮照片：蓝花配橙叶、红建筑配青天"
+    ],
+    "poor": [
+      "想要更多颜色、平滑渐变，或把下半画成写实照片",
+      "标题要写感悟，图文要贴边，或章面不放在中轴上",
+      "密密麻麻的人群，或满是小字招牌的街景，收不成几何徽记"
+    ]
+  },
+  "en": {
+    "name": "Relief-Line Stamp",
+    "tagline": "Turns the subject into a square stamp: bold lines in one colour sit on stippled masses in the other.",
+    "look": "The upper half keeps the photograph: the subject, the large masses and the light of the place stay, and no words are added there. The lower half sets a square travel-souvenir stamp on a warm pale grey-white ground, centred a little high on the axis, the subject and its masses reduced to a geometric emblem. Bold relief-cut lines cut the subject and sit on masses built from stippled gradients in the other colour, with the dry-brush gaps of a pressed stamp; the hues change with the photograph and lock as a complementary pair in strong contrast, bright and lifted, nostalgic, clear and dignified. Margins stay even on every side, nothing touches an edge, and image plus lettering roughly balance the empty ground. Small letters along the arc and the name at the foot are cut with the same knife; below, a left-aligned caption holds a short heavy title, a small place name to the right and museum-label lines, naming an object or place in the photograph, with no personal remark, in any language, with Chinese in simplified characters when Chinese is used, and English only alongside, in a restrained Swiss editorial arrangement.",
+    "traits": [
+      "Complementary relief-line stamp",
+      "Bold lines on stippled masses",
+      "Dry-brush gaps of a pressed stamp",
+      "Warm pale grey-white and even margins",
+      "Arc lettering and exhibit label"
+    ],
+    "good": [
+      "A single subject with a clear outline and large masses: a flower, a deer, a windmill, an alarm clock",
+      "A scene that can become a geometric emblem: a tower with a mountain, a white cottage, a pine seen through a window, a bowl of shaved ice",
+      "A bright photo whose colours already split into a complementary pair: blue flowers with orange leaves, a red building under a blue sky"
+    ],
+    "poor": [
+      "Requests for more colours, a smooth gradient, or a photographic lower half",
+      "Requests for a reflective title, for type or image touching the edge, or for the stamp off the centre axis",
+      "A dense crowd, or a street full of small signs, which will not gather into a geometric emblem"
+    ]
+  },
+  "ja": {
+    "name": "線刻の角印",
+    "tagline": "写真の主体を角印の幾何紋にまとめ、太い陽刻線を別の色の点描の上に重ねます。",
+    "look": "上半分は元の写真のまま、主体の大きな形と場の光を残し、ここへ新しい文字は足しません。下半分は暖かい薄い灰白の地に、中軸よりやや上へ寄せた方形の旅行記念印を置き、主体と大きな形を印面の幾何紋にまとめます。太い陽刻線の主体が、別の色で点描した大きな形の上に乗り、押した印の掠れが残ります。色相は写真に合わせて変わり、補色どうしの強い対比だけを明るく保ち、懐かしく、明快で、端正です。周囲の余白はそろえ、図も字も縁に触れず、下半分では図と字と空白がおおむね釣り合います。弧に沿う小字と印の足元の名称は、絵を刻んだ同じ刃から出ます。印の下は左揃えで重心を押さえ、左に太く短い題、右に小さい地名、その下に展示ラベルの注を置き、題は写真にある具体的な物か場所から取り、感慨は書きません。言語は限らず、中国語を使うときは簡体字にし、英語は添えとして並べ、抑制のきいたスイスの編集面のように組みます。",
+    "traits": [
+      "補色の線刻角印",
+      "陽刻の太線と点描の大形",
+      "押印の掠れ",
+      "暖かな薄い灰白と揃った余白",
+      "弧の小字と印下の展示注"
+    ],
+    "good": [
+      "輪郭と大きな形がはっきりした単体：花、鹿、風車、置時計",
+      "幾何紋にまとめられる景物：塔と山、白い壁の小屋、窓の松、かき氷",
+      "補色がすでに分かれている明るい写真：青い花と橙の葉、赤い建物と青空"
+    ],
+    "poor": [
+      "色を増やしたい、滑らかなグラデーションにしたい、下半分を写実の写真にしたい場合",
+      "題に感慨を書きたい、図や字を縁に付けたい、印を中軸から外したい場合",
+      "人がびっしり、または小さな看板だらけの街並みで、幾何紋にまとまらない場合"
+    ]
+  },
+  "ko": {
+    "name": "선각 각인",
+    "tagline": "사진 속 주체를 사각 도장의 기하 문장으로 모아, 굵은 양각선을 다른 색 점묘 위에 올립니다.",
+    "look": "위쪽은 원래 사진 그대로, 주체의 큰 형태와 현장의 빛이 남고, 여기에 새 글자는 넣지 않습니다. 아래쪽은 따뜻하고 옅은 회백 바닥에, 중심축에서 조금 위에 사각 여행 기념 도장을 두고, 주체와 큰 형태를 도장 안의 기하 문장으로 줄입니다. 굵은 양각선으로 새긴 주체가 다른 색의 점묘 큰 형태 위에 올라가고, 찍힌 도장 특유의 비백이 남습니다. 색은 사진을 따라 바뀌고, 보색끼리만 강한 대비로 밝게 맞추며, 향수와 명쾌함과 단정함이 있습니다. 가장자리 여백은 고르게 두고 그림과 글자가 끝에 닿지 않으며, 아래쪽에서는 그림과 글자와 빈자리가 대략 맞먹습니다. 호를 따른 작은 글자와 도장 아래의 이름은 그림을 새긴 같은 칼에서 나옵니다. 도장 아래 설명은 왼쪽 정렬로 무게를 누르고, 왼쪽에는 굵고 짧은 제목, 오른쪽에는 작은 지명, 그 아래에는 전시 라벨 주를 둡니다. 제목은 사진 속 구체적인 물건이나 장소에서 취하고 감상을 쓰지 않으며, 언어는 가리지 않고, 중국어를 쓸 때는 간체로 하며, 영어는 곁들임으로만 나란히 두어 절제된 스위스 편집면처럼 짜입니다.",
+    "traits": [
+      "보색 선각 사각 도장",
+      "양각 굵은 선과 점묘 큰 형태",
+      "찍힌 도장의 비백",
+      "따뜻한 옅은 회백과 고른 여백",
+      "호를 따른 작은 글자와 도장 아래 전시 주"
+    ],
+    "good": [
+      "윤곽과 큰 형태가 분명한 단일 주체: 꽃, 사슴, 풍차, 탁상시계",
+      "기하 문장으로 모을 수 있는 경물: 탑과 산, 흰 벽 오두막, 창 안의 소나무, 빙수",
+      "보색이 이미 갈라진 밝은 사진: 파란 꽃과 주황 잎, 붉은 건물과 푸른 하늘"
+    ],
+    "poor": [
+      "색을 더하거나, 매끈한 그라데이션으로 하거나, 아래쪽을 사실 사진으로 그리고 싶은 경우",
+      "제목에 감상을 쓰거나, 그림과 글자를 가장자리에 붙이거나, 도장을 중심축에서 빼고 싶은 경우",
+      "사람이 빽빽하거나 작은 간판으로 가득 찬 거리처럼, 기하 문장으로 모이지 않는 경우"
+    ]
+  },
+  "ar": {
+    "name": "ختم الخط البارز",
+    "tagline": "يحوّل العنصر إلى شارة هندسية داخل ختم مربّع، فتقع خطوط بارزة بلون فوق كتل منقّطة بلون آخر.",
+    "look": "يبقى النصف العلوي على حال الصورة كما التُقطت: العنصر وكتله الكبيرة وضوء المكان، ومن دون كلمات تُضاف إليه. يضع النصف السفلي ختماً مربّعاً لتذكار السفر على أرضية رمادية بيضاء دافئة فاتحة، على المحور وأعلى قليلاً، ويُختزل العنصر وكتله إلى شارة هندسية داخل وجه الختم. تقع الخطوط البارزة الغليظة للعنصر فوق كتل منقّطة بتدرّج النقاط من اللون الآخر، مع فجوات الفرشاة الجافة لختم مضغوط؛ وتتغيّر الدرجات مع الصورة وتُقفل في زوج متكامل بتباين قوي، بإضاءة مشرقة، وبنبرة حنين ووضوح ووقار. الهوامش متساوية وواضحة من كل جانب، ولا يلمس الرسم ولا النص الحافة، ويتوازن الرسم مع النص والفراغ في النصف السفلي. الحروف الصغيرة على القوس والاسم عند قدم الختم من السكين نفسها التي نقشت الصورة. تحت الختم تعليق بمحاذاة اليسار يثبّت الثقل: عنوان قصير ثقيل إلى اليسار، واسم مكان صغير إلى اليمين، وتعليق بطاقة عرض تحته. يُؤخذ العنوان من شيء أو مكان محدّد في الصورة، بلا خواطر، بأي لغة، وبالصينية المبسّطة حين تُستخدم الصينية، والإنجليزية إلى جواره مصاحبة فحسب، في ترتيب تحريري سويسري متّزن.",
+    "traits": [
+      "ختم مربّع بخط بارز متكامل اللون",
+      "خطوط غليظة فوق كتل منقّطة",
+      "فجوات فرشاة الختم الجافة",
+      "أرضية رمادية دافئة وهوامش متساوية",
+      "حروف القوس وتعليق بطاقة العرض"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط والكتلة: زهرة، أيل، طاحونة، ساعة منبّه",
+      "مشهد يُختزل إلى شارة: برج مع جبل، كوخ بجدار أبيض، صنوبر من نافذة، ثلج مبشور",
+      "صورة مضيئة بزوج متكامل واضح: زهرة زرقاء مع ورق برتقالي، مبنى أحمر مع سماء زرقاء"
+    ],
+    "poor": [
+      "طلب ألوان أكثر، أو تدرّج ناعم، أو نصف سفلي فوتوغرافي",
+      "طلب عنوان يكتب خاطرة، أو ملامسة الحافة، أو ختم خارج المحور",
+      "زحام أو شارع مليء بلافتات صغيرة، إذ لا يجتمع المشهد في شارة هندسية"
+    ]
+  }
+}
